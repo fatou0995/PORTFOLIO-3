@@ -1,0 +1,179 @@
+/* ===== PAGE A PROPOS ===== */
+
+/* Titre de la section */
+#apropos-title {
+  text-align: center;
+  font-weight: 700;
+  margin: 50px 0 30px;
+  color: #3b2f2f; /* marron foncé */
+}
+
+/* Section Mon parcours */
+.parcours-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 60px;
+  background-color: #f5f0e6; /* beige clair */
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.parcours-text {
+  flex: 1;
+  min-width: 280px;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.parcours-img {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.parcours-img img {
+  max-width: 250px;
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Section Formations */
+.formations {
+  margin: 40px 0;
+  text-align: center;
+}
+
+.formations h2 {
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #3b2f2f;
+}
+
+.formations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.formation-card {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+}
+
+.formation-card:hover {
+  background-color: #d9c9a3; /* beige plus soutenu au survol */
+  transform: translateY(-5px);
+}
+
+/* FOOTER */
+.bg-beige {
+  background-color: #f5f0e6;
+}
+
+.bg-brown {
+  background-color: #3b2f2f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .parcours-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .parcours-text {
+    margin-bottom: 20px;
+  }
+
+  .formations-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .formation-card {
+    max-width: 100%;
+  }
+}
+/* Police */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f6e8; /* beige clair */
+  color: #333;}
+  
+
+.btn-beige:hover,
+.btn-beige:focus {
+  background-color: #e0e0c1; /* beige un peu plus foncé au survol */
+  color: #000;
+}
+/* ===== BOUTON CONTACTEZ-MOI ===== */
+.btn-contact {
+  background-color: #6f3d1f; /* marron foncé */
+  color: #fff; /* texte blanc */
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-contact:hover,
+.btn-contact:focus {
+  background-color: #5a2f18; /* marron plus foncé au survol */
+  color: #fff;
+  transform: translateY(-2px); /* léger effet “pop” */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+/* Police */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f6e8; /* beige clair */
+  color: #333;}
+  /* ===== FOOTER ===== */
+.footer-top {
+  background-color: #f5f0e6; /* beige clair */
+  color: #333;
+  padding: 40px 0;
+}
+
+.footer-bottom {
+  background-color: #6f3d1f; /* marron foncé */
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+}
+.skill-card {
+  background-color: #f9f6e8; /* ou la couleur de tes compétences */
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card img {
+  max-height: 40px; /* taille uniforme des icônes */
+}
+
+.skill-card p {
+  margin-top: 5px;
+  font-size: 0.9rem;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
